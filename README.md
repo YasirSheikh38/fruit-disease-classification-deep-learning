@@ -16,3 +16,5 @@ This project is a **deep learning-based image classification system** that detec
 
 ---
 
+## Screenshot of the Working Code
+![prediction part 1](https://github.com/user-attachments/assets/c8a56ee2-8202-43d9-a201-c96af7b32f36)
